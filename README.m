@@ -62,11 +62,13 @@ Full-stack web application using React.js, Node.js, Express.js, and SQL.
 
 ---
 
-## 📈 GitHub Stats
+## 📌 What I'm Building
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DeepthiSarayuGunda&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DeepthiSarayuGunda&layout=compact&theme=tokyonight)
+- Scalable backend APIs using Python and FastAPI
+- AI-powered SEO and GEO platform features
+- PostgreSQL and Redis-backed backend systems
+- Cloud-ready applications using AWS and Azure
+- Full-stack applications with React.js, Node.js, and SQL
 
 ---
 
